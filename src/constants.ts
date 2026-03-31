@@ -1,0 +1,68 @@
+import { 
+  LayoutGrid, 
+  Ticket, 
+  Users, 
+  MessageSquare, 
+  BookOpen, 
+  Bell, 
+  X, 
+  School, 
+  ShieldCheck, 
+  ArrowRight, 
+  Zap, 
+  Car, 
+  ChevronLeft, 
+  ChevronRight, 
+  MapPin, 
+  ExternalLink, 
+  PlusCircle, 
+  Send, 
+  CheckCircle2,
+  BatteryCharging,
+  IdCard,
+  QrCode,
+  Stethoscope,
+  TrainFront,
+  Clock,
+  Smartphone,
+  Check
+} from 'lucide-react';
+
+export type Screen = 'verify' | 'match' | 'fandom' | 'chat' | 'guide';
+
+export const NAV_ITEMS = [
+  { id: 'match', label: 'Match', icon: Users },
+  { id: 'fandom', label: 'Events', icon: Ticket },
+  { id: 'chat', label: 'Chat', icon: MessageSquare },
+  { id: 'guide', label: 'Guide', icon: BookOpen },
+] as const;
+
+export const ICONS = {
+  LayoutGrid,
+  Ticket,
+  Users,
+  MessageSquare,
+  BookOpen,
+  Bell,
+  X,
+  School,
+  ShieldCheck,
+  ArrowRight,
+  Zap,
+  Car,
+  ChevronLeft,
+  ChevronRight,
+  MapPin,
+  ExternalLink,
+  PlusCircle,
+  Send,
+  CheckCircle2,
+  BatteryCharging,
+  IdCard,
+  QrCode,
+  Stethoscope,
+  TrainFront,
+  Clock,
+  Smartphone,
+  Check
+};
